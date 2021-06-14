@@ -2,12 +2,10 @@
 
 Isagani Inofinada Jr.
 
-https://user-images.githubusercontent.com/83961241/121897085-026f5480-ccf0-11eb-988a-e8844837231b.jpg
-
 Social Media: 
 Instagram: @its_a_ganii
 
-3 things that I am very proud of this School Year:
+# #3 things that I am very proud of this School Year: # #
 
 I started working my first job at Stop and Shop this past November and so far it has been great. The work environment is exquisite and I don't mind talking to Old Ladies about "keeping the bag light"
 
