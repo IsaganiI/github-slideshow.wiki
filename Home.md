@@ -1,4 +1,4 @@
-# #Isagani's Git HUB Page # #
+# Isagani's Git HUB Page #
 
 Isagani Inofinada Jr.
 
@@ -18,6 +18,6 @@ Around last year I started skateboarding and still do on ocassion(So far I can p
 
 The Beginning of Last Month I started to resell shoes by getting into Raffles, primarily on the SNKRS App
 
-I have 
+An Anime I have finished is HunterXHunter
 
 ![](https://user-images.githubusercontent.com/83961241/121897085-026f5480-ccf0-11eb-988a-e8844837231b.jpg)
